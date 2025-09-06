@@ -1,1 +1,1 @@
-Minimal repro for [LINK](https://github.com/biomejs/biome-vscode/issues/770)
+Minimal repro for [this issue](https://github.com/biomejs/biome-vscode/issues/770)
